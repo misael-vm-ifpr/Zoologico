@@ -11,3 +11,16 @@ public enum StatusAnimal
     Em_tratamento,
     Doente
 }
+
+public enum TipoAgua
+{
+    Doce,
+    Salgada
+}
+
+public enum FaseVida
+{
+    Larva,
+    Jovem,
+    Adulto
+}

@@ -1,6 +1,8 @@
+using Zoologico.Domain.Contracts;
+
 namespace Zoologico.Domain.Entities;
 
-public abstract class Funcionario
+public abstract class Funcionario : IExibirDados
 {
     public int Id {get; private set;}
     public string Nome {get; private set;}

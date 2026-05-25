@@ -1,6 +1,8 @@
+using Zoologico.Domain.Contracts;
+
 namespace Zoologico.Domain.Entities;
 
-public abstract class Animal
+public abstract class Animal : IExibirDados
 {
     public int Id {get; private set;}
     public string Nome {get; private set;}
